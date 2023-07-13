@@ -105,7 +105,7 @@ For now, we'll just show you how to use it.
 <i>Here's the syntax</i><br>
 `[hotword] play/pause media`<br>
 `[hotword] stop/resume playback`<br>
-`[hotword] set volume [level]`
+`[hotword] set volume [percentage]`
 
 `Please Note`<br>
 There <i>is</i> a difference between `play media`, and `resume playback`,<br>
@@ -131,11 +131,22 @@ command for the player. Using it will deactivate the player, freeing up valuable
 
 <b>Summary:</b><br>
 `pause media` will pause the currently playing media file,<br>
-remembering your place, when you un-pause it.
+remembering your place, when you un-pause it.<br>
 `stop playback` will 'shutdown' the player, freeing up valuable system resources.<br>
 If you use this command to pause the player, the system will not remember<br>
 where you are, if you try to un-pause it.
 
+`set volume` sets the player's volume.<br>
+this one is tricky.
+
+<i>Here's the syntax</i><br>
+`[hotword] set volume [volume]`
+
+Instead of saying `system command, set volume 40`, you have to say<br>
+`system command, set volume four zero.`<br>
+It has to do with how we made the text to number conversion system.<br>
+Instead of you saying, let's say, "four-thousand," you would have to say "four zero zero zero,"<br>
+in order to have Custoblocks recognize it as a number.
 
 <i>Sorry, this is where the wiki stops for now.<br>
 There's more to come later</i><br>
