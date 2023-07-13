@@ -56,7 +56,7 @@ Custoblocks has a Wikipedia look-up function, so you can ask it questions about 
 `[hotword], who is michal jackson?` 
 
 `Please Note`<br>
-Right now, the only things custoblocks can look up on Wikipedia, are things that answer the questions "Who is," and "What is." That is, unless you want to ask your voice assistant "Who is the empire state building"!
+Right now, the only things Custoblocks can look up on Wikipedia, are things that answer the questions "Who is," and "What is." That is, unless you want to ask your voice assistant "Who is the empire state building"!
 </p>
 
 ***
