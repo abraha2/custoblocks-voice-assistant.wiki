@@ -1,9 +1,12 @@
 <h2 align="center">Welcome to the custoblocks-voice-assistant wiki!</h2>
-
-If you are unfamilear with the word <b>"voice assistant,"</b> or dont't even know what this repository is, read our [README.md](https://github.com/abraha2/RPI-voice-assistant/blob/main/README.md) file.<br>
-
+<p>
+If you are unfamilear with the word <b>"voice assistant,"</b> or dont't even know what this repository is, read our <a href="https://github.com/abraha2/custoblocks-voice-assistant/blob/main/README.md"> README.md</a>
+ file.<br>
+</p>
+<p>
 <b>Let's see...</b><br>
 You just downloaded your very own copy of custoblocks-voice-assistant, and now, you want to jump right in!
+</p>
 
 ### Step 1, calling your assistant
 <p>
@@ -21,28 +24,92 @@ So, to make custoblocks listen to you, you have to get it's attention by saying 
 <p>
   So, you have it's attention, (You've gotten so far!) but what now?
 Let's issue our <b>first command</b>.<br>
+Say into your microphone, "System command, what time is it?"
 
-Let's take a look at the built-in (default) commands that custoblocks already has, fresh out of the box.
+If all went well, you should hear a computerized voice tell you the time, through your computer's speakers.
+</p>
+<p>
+Let's take a look at the built-in (default) commands that custoblocks already has, fresh out of the box.<br>
+</p>
 
 1. [Wikipedia access](#wikipedia-access)
-2. [YouTube playback](YouTube-playback)
-3. Reading the time of day
-4. Jokes
-5. Local media playback
-6. Basic math
-7. Self-termination
-8. System shutdown/reboot
+2. [YouTube playback](#YouTube-playback)
+3. [Fetching the time of day](#fetching-the-time-of-day)
+4. [Jokes](#jokes)
+5. [Local media playback](#local-media-playback)
+6. [Basic math](#basic-math)
+7. [Self-termination](#self-termination)
+8. [System shutdown/reboot](#system-shutdown-and-reboot)
 
 #### Wikipedia access
+<p>
+What is spam, just what is it??<br>
+Well, <b>ask your voice assistant!</b><br>
+Custoblocks has a Wikipedia look-up function, so you can ask it questions about topics already covered on Wikipedia.<br>
+
+<i>Here's the syntax</i><br>
+`[hotword], what is "x?"` <br>
+`[hotword], who is michal jackson?` 
+
+`Please Note`<br>
+Right now, the only things custoblocks can look up on Wikipedia, are things that answer the questions "Who is," and "What is." That is, unless you want to ask your voice assistant "Who is the empire state building"!
+</p>
+
 #### YouTube playback
-#### Reading the time of day
+<p>
+Custoblocks can also play videos/music from YouTube.<br>
+Once you say the voice command, the requested media is opened up in a new tab in your default browser.
+
+<i>Here's the syntax</i><br>
+`[hotword], play on youtube [some random media]`<br>
+
+`Please Note`<br>
+This function is a bit sketchy, due to the fact that it doesn't always work.<br>
+We dont't have a clue as to why!
+</p>
+
+#### Fetching the time of day
+<p>
+Tired of never knowing how much time you've wasted on your computer?<br>
+No prob, buddy. We got you covered!<br>
+You can simply ask y whour voice assistant what time it is, and you'll get a detailed report.
+
+<i> Here's the syntax</i><br>
+`[hotword], [any sentence with the word 'time' in it.]`
+
+The reason this works is because Custoblocks only listens for the word "time."<br>
+If you said `[hotword] spam spam spam time spam eggs and spam` it would tell you the time, without knowing a single difference!
+</p>
+
 #### Jokes
+<p>
+Hey, guess what? We've automated bad dad jokes!<br>
+Custoblocks can tell you a joke, anytime you ask. Good luck understanding it, though!<br>
+(The speech engine isn't very good. We're looking for ways to fix it, though.)
+
+<i>Here's the syntax</i><br>
+`[hotword] [any sentence with the word 'joke' in it.]<br>
+
+(same reason as in the time module.)
+</p>
+
 #### Local media playback
+<p>
+<!--This one's a tad more complicated, hold onto your hats, folks!-->
+
+<i>Sorry, this is where the wiki stops for now.<br>
+There's more to come later</i><br>
+
+<i>We have unfinished buisness -(the devs)</i>
+</p>
+
+<!--
 #### Basic math
 #### Self-termination
-#### System shutdown/reboot
+#### System shutdown and reboot
 
 ### Step 3, making your own commands.
 Unlike Google, Amazon, and Apple, we don't have any access to powerful language recognition software.<br>
 This means that you can't just tell a fresh download of custoblocks to play your favorite music. (No, that would be too easy!)<br>
 Instead, each command has to be <b><i>hand-coded</i></b> in a special format called an <b>elif block</b>.
+-->
