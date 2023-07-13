@@ -1,7 +1,6 @@
-<h2 align="center"> Welcome to the RPI-home-assistant wiki!</h2>
-Let's see...<br>
-You just downloaded your very own copy of custoblocks-voice-assistant, 
-and now, you want to jump right in!
+<h2 align="center">Welcome to the custoblocks-voice-assistant wiki!</h2>
+<b>Let's see...</b><br>
+You just downloaded your very own copy of custoblocks-voice-assistant, and now, you want to jump right in!
 
 ### Step 1, calling your assistant
 <p>
@@ -9,5 +8,6 @@ and now, you want to jump right in!
 A hotword is something you say to make your voice assistant start listening to you.<br>
 For example, "Hey Google," "Alexa," or "Hey Siri," are hotwords from the three<br> most popular voice assistants, today.<br>
 The default hotword for custoblocks is "system command."<br>
-However, you can change it in main.py, if you want.
+However, you can change it in the main.py file, if you want.<br>
+<!-- Insert closing -->
 </p>
