@@ -116,7 +116,8 @@ This command is a tad more complicated. So much so, that we've split it into two
 For now, we'll just show you how to use it.
 
 <i>Here's the syntax</i><br>
-`[hotword] play/pause media`<br>
+`[hotword] play media [media]`<br>
+`[hotword] pause media`<br>
 `[hotword] stop/resume playback`<br>
 `[hotword] set volume [percentage]`
 
