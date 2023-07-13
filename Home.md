@@ -38,8 +38,12 @@ Let's take a look at the built-in (default) commands that custoblocks already ha
 4. [Jokes](#jokes)
 5. [Local media playback](#local-media-playback)
 6. [Basic math calculator](#basic-math-calculator)
+<!--
 7. [Self-termination](#self-termination)
 8. [System shutdown/reboot](#system-shutdown-and-reboot)
+-->
+
+***
 
 #### Wikipedia access
 <p>
@@ -55,6 +59,8 @@ Custoblocks has a Wikipedia look-up function, so you can ask it questions about 
 Right now, the only things custoblocks can look up on Wikipedia, are things that answer the questions "Who is," and "What is." That is, unless you want to ask your voice assistant "Who is the empire state building"!
 </p>
 
+***
+
 #### YouTube playback
 <p>
 Custoblocks can also play videos/music from YouTube.<br>
@@ -67,6 +73,8 @@ Once you say the voice command, the requested media is opened up in a new tab in
 This function is a bit sketchy, due to the fact that it doesn't always work.<br>
 We dont't have a clue as to why!
 </p>
+
+***
 
 #### Fetching the time of day
 <p>
@@ -82,6 +90,8 @@ If you said `[hotword] spam spam spam time spam eggs and spam` it would tell you
 without knowing a single difference!
 </p>
 
+***
+
 #### Jokes
 <p>
 Hey, guess what? We've automated bad dad jokes!<br>
@@ -93,6 +103,8 @@ Custoblocks can tell you a joke, anytime you ask. Good luck understanding it, th
 
 (same reason as in the time module.)
 </p>
+
+***
 
 #### Local media playback
 <p>
@@ -170,6 +182,7 @@ It's a bit tricky to tell which number to put first, when issuing a math-related
 In fact, even <b>we</b> forgot!<br>
 </p>
 
+***
 
 <i>Sorry, this is where the wiki stops for now.<br>
 There's more to come later</i><br>
