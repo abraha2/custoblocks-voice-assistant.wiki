@@ -95,7 +95,36 @@ Custoblocks can tell you a joke, anytime you ask. Good luck understanding it, th
 
 #### Local media playback
 <p>
-<!--This one's a tad more complicated, hold onto your hats, folks!-->
+Imagine you downloaded some music from the web.<br>
+With Custoblock's <b>built-in media player</b>, all you have to do is<br>
+say the word, and it will play the whatever audio/video you want, automatically.<br>
+
+This command is a tad more complicated. For now, we'll just show you how to use it.
+
+<i>Here's the syntax</i><br>
+`[hotword] play/pause media`<br>
+`[hotword] stop/resume playback`
+
+`Please Note`<br>
+There <i>is</i> a difference between `play media`, and `resume playback`,<br>
+as well as a difference between `pause media`, and `stop playback`.<br>
+We'll teach you how to use each one, in turn.
+
+`play media` is for "loading" new media files into the player, and playing them.<br>
+`resume playback` is for <i>un-pausing</i> previously paused media.
+So, if you use `play media` to un-pause the player, it will try to load new<br>
+media into the player and play it, even though you never specified what to play.<br>
+<b>Summary:</b><br>
+`play media` is for telling the player to play a specific media file.<br>
+`resume playback` is for <b>un-pausing</b> previously paused media.<br>
+
+Here's the difference between `pause media`, and `stop playback`.<br>
+`pause media` will temporarily halt the playback of the specific media file you are playing,<br>
+until you un-pause it with `resume playback`. Then, it will start playing it again,<>br>
+right where you left off. (unless you reboot your Raspberry Pi, of course.)<br>
+`stop playback` will completely halt the media playback, and will not remember where you left off,<br>
+even if you use `resume playback`.
+
 
 <i>Sorry, this is where the wiki stops for now.<br>
 There's more to come later</i><br>
@@ -108,8 +137,8 @@ There's more to come later</i><br>
 #### Self-termination
 #### System shutdown and reboot
 
-### Step 3, making your own commands.
+### Step 3, making your own commands.  (Have this on a seperate page.)
 Unlike Google, Amazon, and Apple, we don't have any access to powerful language recognition software.<br>
-This means that you can't just tell a fresh download of custoblocks to play your favorite music. (No, that would be too easy!)<br>
+This means that you can't just tell a fresh download of Custoblocks to play your favorite music. (No, that would be too easy!)<br>
 Instead, each command has to be <b><i>hand-coded</i></b> in a special format called an <b>elif block</b>.
 -->
