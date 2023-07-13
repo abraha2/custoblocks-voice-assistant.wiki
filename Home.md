@@ -104,7 +104,7 @@ For now, we'll just show you how to use it.
 
 <i>Here's the syntax</i><br>
 `[hotword] play/pause media`<br>
-`[hotword] stop/resume playback`
+`[hotword] stop/resume playback`<br>
 `[hotword] set volume [level]`
 
 `Please Note`<br>
