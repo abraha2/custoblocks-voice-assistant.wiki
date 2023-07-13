@@ -72,7 +72,7 @@ We dont't have a clue as to why!
 <p>
 Tired of never knowing how much time you've wasted on your computer?<br>
 No prob, buddy. We got you covered!<br>
-You can simply ask y whour voice assistant what time it is, and you'll get a detailed report.
+You can simply ask your voice assistant what time it is, and you'll get a detailed report.
 
 <i> Here's the syntax</i><br>
 `[hotword], [any sentence with the word 'time' in it.]`
