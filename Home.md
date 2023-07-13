@@ -37,7 +37,7 @@ Let's take a look at the built-in (default) commands that custoblocks already ha
 3. [Fetching the time of day](#fetching-the-time-of-day)
 4. [Jokes](#jokes)
 5. [Local media playback](#local-media-playback)
-6. [Basic math](#basic-math)
+6. [Basic math calculator](#basic-math-calculator)
 7. [Self-termination](#self-termination)
 8. [System shutdown/reboot](#system-shutdown-and-reboot)
 
@@ -78,7 +78,8 @@ You can simply ask your voice assistant what time it is, and you'll get a detail
 `[hotword], [any sentence with the word 'time' in it.]`
 
 The reason this works is because Custoblocks only listens for the word "time."<br>
-If you said `[hotword] spam spam spam time spam eggs and spam` it would tell you the time, without knowing a single difference!
+If you said `[hotword] spam spam spam time spam eggs and spam` it would tell you the time,<br>
+without knowing a single difference!
 </p>
 
 #### Jokes
@@ -139,7 +140,6 @@ where you are, if you try to un-pause it.
 `set volume` sets the player's volume.<br>
 this one is tricky.
 
-<i>Here's the syntax</i><br>
 `[hotword] set volume [volume]`
 
 Instead of saying `system command, set volume 40`, you have to say<br>
@@ -148,18 +148,40 @@ It has to do with how we made the text to number conversion system.<br>
 Instead of you saying, let's say, "four-thousand," you would have to say "four zero zero zero,"<br>
 in order to have Custoblocks recognize it as a number.
 
+`Please Note`<br>
+In order to use the local media player, you first have to show it where all your media is,<br>
+and what you call each file.
+
+
+</p>
+
+#### Basic math calculator
+<p>
+Oh, no! Your calculator is out of batteries!<br>
+Your phone is, as well!<br>
+Whatever will you do?!<br>
+Don't sweat it, though. Custoblocks has a basic math calculator, just for those desperate moments.<br>
+
+<i>Here's the syntax</i><br>
+`add/subtract/multiply/divide [number 1] and [number 2]`
+
+`Please Note`
+It's a bit tricky to tell which number to put first, when issuing a math-related command.<br>
+In fact, even <b>we</b> forgot!<br>
+</p>
+
+
 <i>Sorry, this is where the wiki stops for now.<br>
 There's more to come later</i><br>
 
-<i>We have unfinished buisness -(the devs)</i>
-</p>
+<i>"We have unfinished buisness." -(the devs)</i>
 
 <!--
-#### Basic math
 #### Self-termination
 #### System shutdown and reboot
 
-### Step 3, making your own commands.  (Have this on a seperate page.)
+### Step 3, making your own commands. (or "putting the <b>custom</b> in Custoblocks!")
+(Have this on a seperate page.)
 Unlike Google, Amazon, and Apple, we don't have any access to powerful language recognition software.<br>
 This means that you can't just tell a fresh download of Custoblocks to play your favorite music. (No, that would be too easy!)<br>
 Instead, each command has to be <b><i>hand-coded</i></b> in a special format called an <b>elif block</b>.
