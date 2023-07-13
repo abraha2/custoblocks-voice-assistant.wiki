@@ -130,10 +130,6 @@ We'll teach you how to use each one, in turn.
 So, if you use `play media` to un-pause the player, it will try to load new<br>
 media into the player and play it, even though you never specified what to play.<br>
 
-<b>Summary:</b><br>
-`play media` is for telling the player to play a specific media file.<br>
-`resume playback` is for <b>un-pausing</b> previously paused media.<br>
-
 Here's the difference between `pause media`, and `stop playback`.<br>
 `pause media` will temporarily halt the playback of the specific media file you are playing,<br>
 until you un-pause it with the `resume playback` command. Then, it will start playing the<br>
@@ -141,13 +137,6 @@ media file again, right where you left off. (unless you reboot your Raspberry Pi
 `stop playback` will completely halt playback, and will not remember where you left off,<br>
 even if you use `resume playback`. You could think of it as a sort of shutdown<br>
 command for the player. Using it will deactivate the player, freeing up valuable system resources.<br>
-
-<b>Summary:</b><br>
-`pause media` will pause the currently playing media file,<br>
-remembering your place, when you un-pause it.<br>
-`stop playback` will 'shutdown' the player, freeing up valuable system resources.<br>
-If you use this command to pause the player, the system will not remember<br>
-where you are, if you try to un-pause it.
 
 `set volume` sets the player's volume.<br>
 this one is tricky.
