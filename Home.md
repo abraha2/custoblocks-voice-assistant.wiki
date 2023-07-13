@@ -151,7 +151,8 @@ in order to have Custoblocks recognize it as a number.
 
 `Please Note`<br>
 In order to use the local media player, you first have to show it where all your media is,<br>
-and what you call each file.
+and what you call each file.<br>
+This will be covered later on, in the wiki
 </p>
 
 ***
