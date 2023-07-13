@@ -139,7 +139,7 @@ even if you use `resume playback`. You could think of it as a sort of shutdown<b
 command for the player. Using it will deactivate the player, freeing up valuable system resources.<br>
 
 `set volume` sets the player's volume.<br>
-this one is tricky.
+This one is tricky.
 
 `[hotword] set volume [volume]`
 
