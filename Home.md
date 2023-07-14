@@ -33,13 +33,13 @@ Let's take a look at the built-in (default) commands that custoblocks already ha
 </p>
 
 1. [Wikipedia access](#wikipedia-access)
-2. [YouTube playback](#YouTube-playback)
+2. [YouTube playback](#youtube-playback)
 3. [Fetching the time of day](#fetching-the-time-of-day)
 4. [Jokes](#jokes)
 5. [Local media playback](#local-media-playback)
 6. [Basic math calculator](#basic-math-calculator)
+7. [Termination module](#termination-module)
 <!--
-7. [Self-termination](#self-termination)
 8. [System shutdown/reboot](#system-shutdown-and-reboot)
 -->
 
@@ -175,13 +175,37 @@ In fact, even <b>we</b> forgot!<br>
 
 ***
 
+
+#### Termination module
+<p>
+This command set allows you to do three key tasks.<br>
+each task is reffered to, as an 'exit level,' because each command exits from something
+
+<i>Here's the syntax</i><br>
+`[hotword] abort process, exit level [1-3]`
+
+As we just said, there are three levels of execution, in this command<br>
+
+- Level 1
+  - quit Custoblocks
+- Level 2
+  - reboot your Raspberry Pi
+- Level 3
+  - Shutdown your Raspberry Pi
+
+To do any one of these three tasks (let's say you want to do the second one), you would say this:<br>
+`[hotword] abort process, exit level 2`<br>
+Don't say it now, though, or you won't get to finish this awesome wiki! 
+</p>
+
+***
+
 <i>Sorry, this is where the wiki stops for now.<br>
 There's more to come later</i><br>
 
 <i>"We have unfinished buisness." -(the devs)</i>
 
 <!--
-#### Self-termination
 #### System shutdown and reboot
 
 ### Step 3, making your own commands. (or "putting the <b>custom</b> in Custoblocks!")
