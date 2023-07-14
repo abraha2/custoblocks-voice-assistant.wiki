@@ -42,9 +42,20 @@ We'll be looking at just the second one: `media_archive.py`
 
 Go ahead, don't be shy. Open it up, and take a look at the code inside.<br>
 specifically, look at the line of code that says: `filepath_dict = {"": ""}`<br>
-This line of code is the main engine of the whole file.
-It's only job is storing the location of your audio and video files<br>
+This line of code is the main engine of the whole file.<br>
+It's only job is storing the location of the media you tell it to play.<br>
 All the other code in the file is for reading that one line.
+
+Here, we'll show you how to store your media files in that one line of code.
+
+In python, when you create a variable with curly brackets `{}`<br>
+like this: `filepath_dict = {}` it becomes a dictionary.<br>
+The dictionary stores information in sets of double quotes. `""`<br>
+the set of double quotes before the colon is called the key.<br>
+`filepath_dict = {"": ""}`<br>
+Let's say that you're looking up the word 'soup' in the dictionary.<br>
+The word 'soup' is called the key, and the definition to the word 'soup'<br>
+is called, well, the definition!
 
 <!--
 In short, each block says this:<br>
