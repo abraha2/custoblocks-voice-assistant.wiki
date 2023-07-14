@@ -39,9 +39,6 @@ Let's take a look at the built-in (default) commands that custoblocks already ha
 5. [Local media playback](#local-media-playback)
 6. [Basic math calculator](#basic-math-calculator)
 7. [Termination module](#termination-module)
-<!--
-8. [System shutdown/reboot](#system-shutdown-and-reboot)
--->
 
 ***
 
@@ -200,14 +197,13 @@ Don't say it now, though, or you won't get to finish this awesome wiki!
 
 ***
 
+
 <i>Sorry, this is where the wiki stops for now.<br>
 There's more to come later</i><br>
 
 <i>"We have unfinished buisness." -(the devs)</i>
 
 <!--
-#### System shutdown and reboot
-
 ### Step 3, making your own commands. (or "putting the <b>custom</b> in Custoblocks!")
 (Have this on a seperate page.)
 Unlike Google, Amazon, and Apple, we don't have any access to powerful language recognition software.<br>
