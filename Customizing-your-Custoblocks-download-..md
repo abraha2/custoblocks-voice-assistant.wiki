@@ -76,8 +76,8 @@ each of these is called a <b>dictionary entry</b>
 What if you want to put multiple songs (entries) into the dictionary?
 That's easy! all you do is put a comma after the second set of quotes.<br>
 `filepath_dict = {"": "",}`
-Then, with your text cursur <i>just</i> after that comma, you press enter<br>
-to start a new line. (You don't HAVE to do that, though. it just looks neater)<br>
+Then, with your text cursur <i>just</i> after that comma, you press enter to start a new line.<br>
+(You don't HAVE to do that, though. it just looks neater)<br>
 After that, you just type out another set of quotes, like this:
 `"": ""`
 In the end, the variable should look like this:<br>
