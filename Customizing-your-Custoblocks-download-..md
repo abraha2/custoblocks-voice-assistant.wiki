@@ -97,6 +97,11 @@ Like this:<br>
 `"": ""`<br>
 This is just for looks, and doesn't matter at all. 
 
+Once you have at least one dictionary entry programmed into the `media_archive.py`<br>
+file, you can start using Custoblocks to play media on your Raspberry Pi, hands-free.<br>
+Although, your accesable library will only be as large as the filepaths you've programmed<br>
+into the dictionary.
+
 ***
 
 <!--
