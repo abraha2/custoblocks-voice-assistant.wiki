@@ -207,13 +207,3 @@ Let your kids have fun spitting random nonsense commands into the microphone.<br
 Last, but not least, make that thing fully <i>yours</i>.<br>
 Customise the heck out of it, with our upcoming tutorial.
 </p>
-
-<!--
-<i>Sorry, this is where the wiki stops for now.<br>
-There's more to come later</i><br>
-
-<i>"We have unfinished buisness." -(the devs)</i>
-
-### Step 3, making your own commands. (or "putting the <b>custom</b> in Custoblocks!")
-(Have this on a seperate page.)
--->
