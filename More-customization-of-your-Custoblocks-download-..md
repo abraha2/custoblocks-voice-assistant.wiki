@@ -12,6 +12,20 @@ Let's get right to it.
 
 <h3>preperation/explanation</h3>
 <p>
+Another thing in the Custoblocks repository , is the file: `main.py`<br>
+<i>Random fact:</i> You can rename this file as anything. It won't break the program!<br>
+Try renaming it to your assistant's hotword.  I think you'll like that.<br>
+
+Anyway, I want you to open that file in thonny, just like we did with `media_archive.py`<br>
+Inside, you should see a bunch of code. It might be complicated, but we'll walk you through it.<br>
+Navigate through the file, until you see a cluster of lines, beginning with `if`,`elif`, or `for`.<br>
+We'll focus on these lines for a while.<br>
+See how the code is grouped together into 'paragraphs' (or blocks) of code?
+Furthermore, do you see how each paragraph (block ) begins with one of the following:<br>
+`if`,`elif`, or `for`, and ends with `return`?<br>
+Of course, you can see more `if`, `elif`, and `for` statements, nested inside of these<br>
+'paragraphs.' However, those do not mark the start of new paragraphs. Instead, they merely<br>
+reside inside, and are part of, the main paragraph of code.
 </p>
 
 <!--
