@@ -1,7 +1,7 @@
 <h1>Putting the Custom into Custoblocks</h1>
 
-So, we've covered the first two steps, so far.<br>H
-ow to get your assistant's attention, and how to issue it a command.<br>
+So, we've covered the first two steps, so far.<br>
+How to get your assistant's attention, and how to issue it a command.<br>
 Now, we will cover the third step:
 
 <h2>Making Custoblocks your own!</h2>
@@ -46,7 +46,8 @@ This line of code is the main engine of the whole file.<br>
 It's only job is storing the location of the media you tell the media player to play.<br>
 All the other code in the file is for reading that one line.
 
-Here, we'll show you how to store your media files in that one line of code.
+Here, we'll show you how to store your media files in that one line of code,<br>
+but first, we have to teach you <b>how to use a dictionary</b>.
 
 In python, when you create a variable with curly brackets `{}`<br>
 like this: `filepath_dict = {}` it becomes a dictionary.<br>
@@ -60,7 +61,18 @@ I  think that's pretty self-explanitory.<br>
 With all that in mind, her's how to write a <b>dictionary entry</b><br>
 `dictionary_entry = {"soup": "A delicious, hot, brothy liquid that is eaten from a bowl"}`
 
+In the same way, you want to take the names of your song files, and put them<br>
+into the place the key is stored, in the dictionary.
+
+Let's say that you want to put 'Love Story,' by tailor swift into the filepath_dict variable,<br>
+so that you can play it with a voice command, later.<br>
+Here's how you would do it.<br>
+`filepath_dict = {"love story": "/home/pi/music/love-story.mp3"}`<br>
+Here's how to do it for another song: (Step, Step by Elza Kansaki)<br>
+`filepath_dict = {"step step": "/home/pi/Music/step-step.mp3"}`
+
 <!--
+(this paragraph is for command creation)
 In short, each block says this:<br>
 
 "if [some random keyword(s)] is found in the voice input, then do these things."<br>
