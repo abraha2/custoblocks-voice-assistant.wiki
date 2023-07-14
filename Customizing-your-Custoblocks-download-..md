@@ -103,19 +103,3 @@ file, you can start using Custoblocks to play media on your Raspberry Pi, hands-
 Although, your accesable library will only be as large as the filepaths you've programmed into the dictionary.
 
 ***
-
-<!--
-(this paragraph is for command creation)
-In short, each block says this:<br>
-
-"if [some random keyword(s)] is found in the voice input, then do these things."<br>
-
-Once you understand that, making new commands becomes very easy!<br>
-Ok, not that easy, you still have to know enough Python code.<br>
-However, we will guide you through some basics.
--->
-
-<i>Sorry, this is where the wiki stops for now.<br>
-There's more to come later</i><br>
-
-<i>"We have unfinished buisness." -(the devs)</i>
