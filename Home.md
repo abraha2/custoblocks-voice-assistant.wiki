@@ -197,13 +197,23 @@ Don't say it now, though, or you won't get to finish this awesome wiki!
 
 ***
 
+### Congradulations!
+<p>
+Now, you can operate Custoblocks, your very own, open-source,<br>
+customisable voice assistant.<br>
+Go test it out, build a hands-free kareoke machine, or a calculator with no buttons!<br>
+Let your kids have fun spitting random nonsense commands into the microphone.<br>
+(You <b><i>know</i></b> they will)<br>
+Last, but not least, make that thing fully <i>yours</i>.<br>
+Customise the heck out of it, with our upcoming tutorial.
+</p>
 
+<!--
 <i>Sorry, this is where the wiki stops for now.<br>
 There's more to come later</i><br>
 
 <i>"We have unfinished buisness." -(the devs)</i>
 
-<!--
 ### Step 3, making your own commands. (or "putting the <b>custom</b> in Custoblocks!")
 (Have this on a seperate page.)
 Unlike Google, Amazon, and Apple, we don't have any access to powerful language recognition software.<br>
