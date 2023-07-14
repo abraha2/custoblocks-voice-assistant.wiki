@@ -27,7 +27,7 @@ Yup, that's right. I'm looking at you,
 We didn't do this step in the previous page.<br>
 That's because it technically fell under 'customization,' and not 'setup.'<br>
 </p>
-By now, you've probably noticed two files in the Custoblocks repository.<br>
+By now, you may have noticed two files in the Custoblocks repository.<br>
 
 `vlc_player_lib.py`
 and
@@ -41,7 +41,8 @@ We'll be looking at just the second one: `media_archive.py`
 
 Go ahead, don't be shy. Open it up, and take a look at the code inside.<br>
 You might want to use <b>Thony</b> for this. You can find it the<br>
-programming tab of the start menu, or install it using `sudo apt install thonny`.<br>
+programming tab of the start menu, or install from your terminanal<br>
+(start menu/accesories/terminal) using `sudo apt install thonny`.<br>
 Now that you've opened it, I want you to look at the line of code that says:<br>
 `filepath_dict = {"": ""}`<br>
 This line of code is the main engine of the whole file.<br>
@@ -64,24 +65,24 @@ With all that in mind, her's how to write a <b>dictionary entry</b><br>
 `dictionary_entry = {"soup": "A delicious, hot, brothy liquid that is eaten from a bowl"}`
 
 In the same way, you want to take the names of your song files, and put them<br>
-into the place where the key is stored, and the song;s filepath, int othe place<br>
+into the place where the key is stored, and the song's filepath, into the place<br>
 where the definition is stored.
 
-Let's say that you want to put 'Love Story,' by tailor swift into the filepath_dict variable,<br>
+Let's say that you want to put 'Love Story, by Tailor Swift,' into the `filepath_dict` variable,<br>
 so that you can play it with a voice command, later.<br>
 Here's how you would do it.<br>
 `filepath_dict = {"love story": "/home/pi/music/love-story.mp3"}`<br>
 Here's how to do it for another song: (Step, Step by Elza Kansaki)<br>
 `filepath_dict = {"step step": "/home/pi/Music/step-step.mp3"}`<br>
-each of these is called a <b>dictionary entry</b>
+Each of these is called a <b>dictionary entry</b>
 
-What if you want to put multiple songs (entries) into the dictionary?
+What if you want to put multiple songs (entries) into the dictionary?<br>
 That's easy! all you do is put a comma after the second set of quotes.<br>
-`filepath_dict = {"": "",}`
+`filepath_dict = {"": "",}`<br>
 Then, with your text cursur <i>just</i> after that comma, you press enter to start a new line.<br>
 (You don't HAVE to do that, though. it just looks neater)<br>
-After that, you just type out another set of quotes, like this:
-`"": ""`
+After that, you just type out another set of quotes, like this:<br>
+`"": ""`<br>
 In the end, the variable should look like this:<br>
 `filepath_dict = {"": "",`<br>
                  `"": ""}`<br>
@@ -99,8 +100,7 @@ This is just for looks, and doesn't matter at all.
 
 Once you have at least one dictionary entry programmed into the `media_archive.py`<br>
 file, you can start using Custoblocks to play media on your Raspberry Pi, hands-free.<br>
-Although, your accesable library will only be as large as the filepaths you've programmed<br>
-into the dictionary.
+Although, your accesable library will only be as large as the filepaths you've programmed into the dictionary.
 
 ***
 
