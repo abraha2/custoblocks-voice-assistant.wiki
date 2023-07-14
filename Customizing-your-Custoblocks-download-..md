@@ -22,8 +22,8 @@ In short, each block says this:<br>
 "if [some random keyword(s)] is found in the voice input, then do these things."<br>
 
 Once you understand that, making new commands becomes very easy!<br>
-...
-Ok, not that easy, you still have to know some Python code.<br>
+...<br>
+Ok, not that easy, you still have to know <i>some</i> Python code.<br>
 However, we will guide you through some basics.
 
 <i>Sorry, this is where the wiki stops for now.<br>
