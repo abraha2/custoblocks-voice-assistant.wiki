@@ -40,7 +40,7 @@ so that Custoblocks knows where to find them.<br>
 We'll be looking at just the second one: `media_archive.py`
 
 Go ahead, don't be shy. Open it up, and take a look at the code inside.<br>
-You might want to use <b>Thony</b> for this. you can find it the<br>
+You might want to use <b>Thony</b> for this. You can find it the<br>
 programming tab of the start menu, or install it using `sudo apt install thonny`.<br>
 Now that you've opened it, I want you to look at the line of code that says:<br>
 `filepath_dict = {"": ""}`<br>
