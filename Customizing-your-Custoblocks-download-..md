@@ -18,9 +18,33 @@ Instead, each command has to be <b><i>hand-coded</i></b> in a special format cal
 of code that makes up each command, is usually preceeded by the word `elif`.<br>
 However, we don't need this info at the moment, so we'll get back to it, later.
 
-<!--
-We first need to finish setting up some factory commands, before we make our own from scratch.
--->
+We first need to finish setting up one specific command, before we make our own from scratch.<br>
+Yup, that's right. I'm looking at you,
+<b>Local media player!</b>
+
+<h3>Setting up the media player</h3>
+<p>
+In the previous page, there's something we forgot to do.<br>
+That's because it technically fell under 'customization.'
+That's right, we need to set up the media player.
+</p>
+By now, you've probably noticed two files in the Custoblocks repository.<br>
+
+`vlc_player_lib.py`
+and
+`media _archive.py`<br>
+
+These are the two Python scripts that make up the local media player.<br>
+The first one is for actually playing audio and video, while the second is<br>
+for storing the <i>paths</i> to those audio and video files that you want to play,<br>
+so that Custoblocks knows where to find them.<br>
+We'll be looking at just the second one: `media_archive.py`
+
+Go ahead, don't be shy. Open it up, and take a look at the code inside.<br>
+specifically, look at the line of code that says: `filepath_dict = {"": ""}`<br>
+This line of code is the main engine of the whole file.
+It's only job is storing the location of your audio and video files<br>
+All the other code in the file is for reading that one line.
 
 <!--
 In short, each block says this:<br>
