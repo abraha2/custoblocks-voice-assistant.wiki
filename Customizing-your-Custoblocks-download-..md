@@ -95,6 +95,8 @@ Like this:<br>
 `"": ""`<br>
 This is just for looks, and doesn't matter at all. 
 
+***
+
 <!--
 (this paragraph is for command creation)
 In short, each block says this:<br>
