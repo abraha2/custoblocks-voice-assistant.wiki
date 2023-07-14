@@ -216,7 +216,4 @@ There's more to come later</i><br>
 
 ### Step 3, making your own commands. (or "putting the <b>custom</b> in Custoblocks!")
 (Have this on a seperate page.)
-Unlike Google, Amazon, and Apple, we don't have any access to powerful language recognition software.<br>
-This means that you can't just tell a fresh download of Custoblocks to play your favorite music. (No, that would be too easy!)<br>
-Instead, each command has to be <b><i>hand-coded</i></b> in a special format called an <b>elif block</b>.
 -->
