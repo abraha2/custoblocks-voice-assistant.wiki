@@ -23,7 +23,7 @@ In short, each block says this:<br>
 
 Once you understand that, making new commands becomes very easy!<br>
 ...<br>
-Ok, not that easy, you still have to know <i>some</i> Python code.<br>
+Ok, not that easy, you still have to know enough Python code.<br>
 However, we will guide you through some basics.
 
 <i>Sorry, this is where the wiki stops for now.<br>
