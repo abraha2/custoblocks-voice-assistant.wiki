@@ -24,9 +24,8 @@ Yup, that's right. I'm looking at you,
 
 <h3>Setting up the media player</h3>
 <p>
-In the previous page, there's something we forgot to do.<br>
-That's because it technically fell under 'customization.'<br>
-That's right, we need to set up the media player.
+We didn't do this step in the previous page.<br>
+That's because it technically fell under 'customization,' and not 'setup.'<br>
 </p>
 By now, you've probably noticed two files in the Custoblocks repository.<br>
 
@@ -41,7 +40,7 @@ so that Custoblocks knows where to find them.<br>
 We'll be looking at just the second one: `media_archive.py`
 
 Go ahead, don't be shy. Open it up, and take a look at the code inside.<br>
-specifically, look at the line of code that says: `filepath_dict = {"": ""}`<br>
+Specifically, look at the line of code that says: `filepath_dict = {"": ""}`<br>
 This line of code is the main engine of the whole file.<br>
 It's only job is storing the location of the media you tell the media player to play.<br>
 All the other code in the file is for reading that one line.
