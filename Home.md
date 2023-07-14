@@ -205,5 +205,5 @@ Go test it out, build a hands-free kareoke machine, or a calculator with no butt
 Let your kids have fun spitting random nonsense commands into the microphone.<br>
 (You <b><i>know</i></b> they will)<br>
 Last, but not least, make that thing fully <i>yours</i>.<br>
-Customize the heck out of it, with our customization tutorial, on the [next page]().
+Customize the heck out of it, with our customization tutorial, on the [next page](https://github.com/abraha2/custoblocks-voice-assistant/wiki/Customizing-your-Custoblocks-download-.).
 </p>
