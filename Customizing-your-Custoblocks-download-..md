@@ -25,7 +25,7 @@ Yup, that's right. I'm looking at you,
 <h3>Setting up the media player</h3>
 <p>
 In the previous page, there's something we forgot to do.<br>
-That's because it technically fell under 'customization.'
+That's because it technically fell under 'customization.'<br>
 That's right, we need to set up the media player.
 </p>
 By now, you've probably noticed two files in the Custoblocks repository.<br>
@@ -46,8 +46,8 @@ This line of code is the main engine of the whole file.<br>
 It's only job is storing the location of the media you tell the media player to play.<br>
 All the other code in the file is for reading that one line.
 
-Here, we'll show you how to store your media files in that one line of code,<br>
-but first, we have to teach you <b>how to use a dictionary</b>.
+Here, we'll show you how to store your media's <i>filepath</i> in that one line of code.<br>
+First, we have to teach you <b>how to use a dictionary</b>.
 
 In python, when you create a variable with curly brackets `{}`<br>
 like this: `filepath_dict = {}` it becomes a dictionary.<br>
@@ -62,14 +62,38 @@ With all that in mind, her's how to write a <b>dictionary entry</b><br>
 `dictionary_entry = {"soup": "A delicious, hot, brothy liquid that is eaten from a bowl"}`
 
 In the same way, you want to take the names of your song files, and put them<br>
-into the place the key is stored, in the dictionary.
+into the place where the key is stored, and the song;s filepath, int othe place<br>
+where the definition is stored.
 
 Let's say that you want to put 'Love Story,' by tailor swift into the filepath_dict variable,<br>
 so that you can play it with a voice command, later.<br>
 Here's how you would do it.<br>
 `filepath_dict = {"love story": "/home/pi/music/love-story.mp3"}`<br>
 Here's how to do it for another song: (Step, Step by Elza Kansaki)<br>
-`filepath_dict = {"step step": "/home/pi/Music/step-step.mp3"}`
+`filepath_dict = {"step step": "/home/pi/Music/step-step.mp3"}`<br>
+each of these is called a <b>dictionary entry</b>
+
+What if you want to put multiple songs (entries) into the dictionary?
+That's easy! all you do is put a comma after the second set of quotes.<br>
+`filepath_dict = {"": "",}`
+Then, with your text cursur <i>just</i> after that comma, you press enter<br>
+to start a new line. (You don't HAVE to do that, though. it just looks neater)<br>
+After that, you just type out another set of quotes, like this:
+`"": ""`
+In the end, the variable should look like this:<br>
+`filepath_dict = {"": "",`<br>
+                 `"": ""}`<br>
+or this:<br>
+`filepath_dict = {"": "", "": ""}`<br>
+It doesn't matter which one it looks like, as long as it looks like one of them.
+
+`Please Note`<br>
+It's fine if, when you press enter, the computer auto-moves the<br>
+second set of quotes to be under the first one.<br>
+Like this:<br>
+`"": ""`<br>
+`"": ""`<br>
+This is just for looks, and doesn't matter at all. 
 
 <!--
 (this paragraph is for command creation)
