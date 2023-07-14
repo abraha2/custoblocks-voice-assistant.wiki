@@ -40,7 +40,10 @@ so that Custoblocks knows where to find them.<br>
 We'll be looking at just the second one: `media_archive.py`
 
 Go ahead, don't be shy. Open it up, and take a look at the code inside.<br>
-Specifically, look at the line of code that says: `filepath_dict = {"": ""}`<br>
+You might want to use <b>Thony</b> for this. you can find it the<br>
+programming tab of the start menu, or install it using `sudo apt install thonny`.<br>
+Now that you've opened it, I want you to look at the line of code that says:<br>
+`filepath_dict = {"": ""}`<br>
 This line of code is the main engine of the whole file.<br>
 It's only job is storing the location of the media you tell the media player to play.<br>
 All the other code in the file is for reading that one line.
