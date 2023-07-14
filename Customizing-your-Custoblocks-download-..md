@@ -17,3 +17,8 @@ Instead, each command has to be <b><i>hand-coded</i></b> in a special format cal
 `elif` block. The reason we call them this is that each 'paragraph' (or block)<br>
 of code that makes up each command, is usually preceeded by the word `elif`.
 
+In short, each block says this:<br>
+
+if [some random keyword(s)] is found in the voice input, then do these things.<br>
+
+Once you understand that, making new commands becomes very easy!<br>
