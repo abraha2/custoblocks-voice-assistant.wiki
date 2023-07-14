@@ -200,10 +200,10 @@ Don't say it now, though, or you won't get to finish this awesome wiki!
 ### Congradulations!
 <p>
 Now, you can operate Custoblocks, your very own, open-source,<br>
-customisable voice assistant.<br>
+customizable voice assistant.<br>
 Go test it out, build a hands-free kareoke machine, or a calculator with no buttons!<br>
 Let your kids have fun spitting random nonsense commands into the microphone.<br>
 (You <b><i>know</i></b> they will)<br>
 Last, but not least, make that thing fully <i>yours</i>.<br>
-Customise the heck out of it, with our upcoming tutorial.
+Customize the heck out of it, with our next tutorial.
 </p>
