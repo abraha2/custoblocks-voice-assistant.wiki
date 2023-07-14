@@ -1,9 +1,9 @@
 <h1>Putting the Custom into Custoblocks</h1>
-<p>
+
 So, we've covered the first two steps, so far.<br>H
 ow to get your assistant's attention, and how to issue it a command.<br>
 Now, we will cover the third step:
-</p>
+
 <h2>Making Custoblocks your own!</h2>
 <p>
 In this page of the wiki, we will show you how to customize existing commands,<br>
@@ -22,7 +22,6 @@ In short, each block says this:<br>
 "if [some random keyword(s)] is found in the voice input, then do these things."<br>
 
 Once you understand that, making new commands becomes very easy!<br>
-...<br>
 Ok, not that easy, you still have to know enough Python code.<br>
 However, we will guide you through some basics.
 
