@@ -11,7 +11,7 @@ Let's get right to it.
 </p>
 
 <h3>preperation/explanation</h3>
-<p>
+
 Another thing in the Custoblocks repository , is the file `main.py`<br>
 <i>Random fact:</i> You can rename this file as anything. It won't break the program!<br>
 Try renaming it to your assistant's hotword.  I think you'll like that.<br>
@@ -26,7 +26,7 @@ Furthermore, do you see how each paragraph (block ) begins with one of the follo
 Of course, you can see more `if`, `elif`, and `for` statements, nested inside of these<br>
 'paragraphs.' However, those do not mark the start of new paragraphs. Instead, they merely<br>
 reside inside, and are part of, the main paragraph of code.
-</p>
+
 
 <!--
 (this paragraph is for command creation)
