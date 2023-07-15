@@ -12,7 +12,7 @@ Let's get right to it.
 
 <h3>preperation/explanation</h3>
 
-Another thing in the Custoblocks repository , is the file `main.py`<br>
+Another thing in the Custoblocks repository is the file `main.py`.<br>
 <i>Random fact:</i> You can rename this file as anything. It won't break the program!<br>
 Try renaming it to your assistant's hotword.  I think you'll like that.<br>
 
