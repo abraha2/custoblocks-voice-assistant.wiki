@@ -13,7 +13,7 @@ Let's get right to it.
 <h3>preperation/explanation</h3>
 
 Another thing in the Custoblocks repository is the file `main.py`.<br>
-<i>Random fact:</i> You can rename this file as anything. It won't break the program!<br>
+<i>Random fact:</i> You can rename this file as anything, and it won't break the program!<br>
 Try renaming it to your assistant's hotword.  I think you'll like that.<br>
 
 Anyway, I want you to open that file in thonny, just like we did with `media_archive.py`<br>
