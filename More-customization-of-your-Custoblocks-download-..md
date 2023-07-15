@@ -6,7 +6,7 @@ Now that we've finished setting up the media player, we can move on to the real 
 <h2>Building your <b><b>own</i></b> commands
 <p>
 We're finally here!<br>
-One of the coolest things about Custoblocks is that you can make your own commands!
+One of the coolest things about Custoblocks is that you can make your own commands!<br>
 Let's get right to it.
 </p>
 
@@ -21,11 +21,11 @@ Inside, you should see a bunch of code. It might be complicated, but we'll walk 
 Navigate through the file, until you see a cluster of lines, beginning with `if`,`elif`, or `for`.<br>
 We'll focus on these lines for a while.<br>
 See how the code is grouped together into 'paragraphs' (or blocks) of code?
-Furthermore, do you see how each paragraph (block ) begins with one of the following:<br>
+Furthermore, do you see how each block begins with one of the following:<br>
 `if`,`elif`, or `for`, and ends with `return`?<br>
 Of course, you can see more `if`, `elif`, and `for` statements, nested inside of these<br>
-'paragraphs.' However, those do not mark the start of new paragraphs. Instead, they merely<br>
-reside inside, and are part of, the main paragraph of code.
+blocks. However, those do not mark the start of new blocks. Instead, they merely<br>
+reside inside, and are part of, the main block of code.
 
 
 <!--
