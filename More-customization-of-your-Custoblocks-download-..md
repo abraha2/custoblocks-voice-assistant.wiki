@@ -6,7 +6,7 @@ Now that we've finished setting up the media player, we can move on to the real 
 <h2>Building your <b><b>own</i></b> commands
 <p>
 We're finally here!<br>
-One of the coolest parts Custoblocks is that you can make your own commands!
+One of the coolest things about Custoblocks is that you can make your own commands!
 Let's get right to it.
 </p>
 
