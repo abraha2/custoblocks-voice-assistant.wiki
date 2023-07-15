@@ -25,7 +25,7 @@ Furthermore, do you see how each block begins with one of the following:<br>
 `if`,`elif`, or `for`, and ends with `return`?<br>
 Of course, you can see more `if`, `elif`, and `for` statements, nested inside of these<br>
 blocks. However, those do not mark the start of new blocks. Instead, they merely<br>
-reside inside, and are part of, the main block of code.
+reside inside, and are part of, the main blocks of code.
 
 
 <!--
