@@ -36,8 +36,8 @@ In short, each block says this:<br>
 `# delete those keywords from the voice input`<br>
 `process the remaining text (from the voice input)`<br>
 `return the result.`<br>
-The line beginning with `#` is only here, if the computer doesn't need the detected keyword(s),<br>
-while processing it's response.
+The line beginning with `#` is only here, if the computer<br>
+doesn't need the detected keyword(s), while processing it's response.
 
 Once you understand all this, making new commands becomes very easy!<br>
 Ok, not that easy, you still have to know enough Python code.<br>
