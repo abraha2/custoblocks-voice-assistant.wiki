@@ -48,12 +48,24 @@ However, we will guide you through some basics
   - If you need a lot of code for the block, just write a little code, and import the rest.
 - `elif` can only begin the block if the previous block begins with `if`, or `elif`
 
+That's all the basics we can cover, without launching into a full-blown Python class.
 Like we said before, even though we taught you some basics, you'll <i>still</i> need<br>
 some Python knowledge/experience, in order to write a command block.
 This is <i>not</i> a python class, it's a software wiki.
+
 ***
 
+<h3>Turn your imagination loose!</h3>
+
+Now that we've walked you throug a lot about how to customize your Custoblocks download,<br>
+it's up to you, to do the rest.
+So go program your your dream command, or (if you don't know how)<br>
+hit the books, and learn some python!
+
+
+<!--
 <i>Sorry, this is where the wiki stops for now.<br>
 There's more to come later</i><br>
 
 <i>"We have unfinished buisness." -(the devs)</i>
+-->
