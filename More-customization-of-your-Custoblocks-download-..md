@@ -49,6 +49,7 @@ However, we will guide you through some basics
 - `elif` can only begin the block if the previous block begins with `if`, or `elif`
 
 That's all the basics we can cover, without launching into a full-blown Python class.
+
 Like we said before, even though we taught you some basics, you'll <i>still</i> need<br>
 some Python knowledge/experience, in order to write a command block.
 This is <i>not</i> a python class, it's a software wiki.
