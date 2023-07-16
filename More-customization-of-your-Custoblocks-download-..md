@@ -57,7 +57,7 @@ This is <i>not</i> a python class, it's a software wiki.
 
 <h3>Turn your imagination loose!</h3>
 
-Now that we've walked you throug a lot about how to customize your Custoblocks download,<br>
+Now that we've walked you throug a lot about how to customize your Custoblocks download,
 it's up to you, to do the rest.<br>
 So go program your your dream command, or (if you don't know how)
 hit the books, and [learn some python!](https://www.learnpython.org)
