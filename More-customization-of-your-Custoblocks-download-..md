@@ -23,8 +23,8 @@ We'll focus on these lines for a while.<br>
 See how the code is grouped together into 'paragraphs' (or blocks) of code?<br>
 Furthermore, do you see how each block begins with one of the following:<br>
 `if`,`elif`, or `for`, and ends with `return`?<br>
-Of course, you can see more `if`, `elif`, and `for` statements, nested inside of these<br>
-blocks. However, those do not mark the start of new blocks. Instead, they merely<br>
+Of course, you can see more `if`, `elif`, and `for` statements, nested inside of these blocks.<br>
+However, those do not mark the start of new blocks. Instead, they merely<br>
 reside inside, and are part of, the main blocks of code.
 
 Now that you recognise the beginning, end, and overall structure of each command's code block,<br>
