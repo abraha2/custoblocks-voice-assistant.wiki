@@ -60,7 +60,7 @@ This is <i>not</i> a python class, it's a software wiki.
 Now that we've walked you throug a lot about how to customize your Custoblocks download,<br>
 it's up to you, to do the rest.
 So go program your your dream command, or (if you don't know how)<br>
-hit the books, and learn some python!
+hit the books, and [learn some python!](https://www.learnpython.org)
 
 
 <!--
